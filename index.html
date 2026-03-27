@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Page</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="#" class="nav-logo">ARCH.</a>
+      <ul class="nav-links">
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">Collections</a></li>
+        <li><a href="#">About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn">
+          🛒<span class="cart-badge" id="cartBadge">2</span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="product-wrap">
+      <div class="gallery">
+        <div class="main-img" id="mainImg">
+          <div id="mainEmoji">👟</div>
+          <div class="zoom-hint">🔍 Zoom</div>
+        </div>
+        <div class="thumbs-row" id="thumbsRow"></div>
+      </div>
+      <div class="info">
+        <div class="brand">ARCH Studios · Sneakers</div>
+        <h1>Air Arch Pro X1 Limited Edition</h1>
+        <div class="rating-row">
+          <div class="stars">★★★★★</div>
+          <div class="rating-count">4.9 (284 reviews)</div>
+          <div
+            style="width: 1px; height: 16px; background: #ddd; margin: 0 2px"
+          ></div>
+          <div style="font-size: 13px; color: #10b981; font-weight: 600">
+            ✓ In stock
+          </div>
+        </div>
+        <div class="price-row">
+          <div class="price">R$689</div>
+          <div class="price-old">R$899</div>
+          <div class="save-badge">Save 23%</div>
+        </div>
+        <p class="desc">
+          Engineered for performance and style. The Air Arch Pro X1 features our
+          revolutionary AirCush™ sole technology, premium full-grain leather
+          upper, and limited edition colorways. Comfort that lasts all day.
+        </p>
+
+        <div class="opt-label">
+          Color —
+          <span
+            style="font-weight: 500; text-transform: none; letter-spacing: 0"
+            id="colorName"
+          >
+            Midnight Black
+          </span>
+        </div>
+        <div class="color-opts" id="colorOpts"></div>
+
+        <div class="opt-label">
+          Size (EU) —
+          <span
+            style="font-weight: 500; text-transform: none; letter-spacing: 0"
+            id="sizeName"
+          >
+            Select size
+          </span>
+        </div>
+        <div class="size-opts" id="sizeOpts"></div>
+
+        <div class="qty-row">
+          <div class="opt-label" style="margin: 0">Qty:</div>
+          <div class="qty-ctrl">
+            <button class="qty-btn" id="qtyMinus">−</button>
+            <div class="qty-num" id="qtyNum">1</div>
+            <button class="qty-btn" id="qtyPlus">+</button>
+          </div>
+        </div>
+        <div class="btn-row">
+          <button class="btn-add" id="addToCart">Add to Cart 🛒</button>
+          <button class="btn-wish" id="wishBtn">🤍</button>
+        </div>
+        <div class="features">
+          <div class="feat">
+            <span class="feat-icon">🚚</span>
+            <div class="feat-text">
+              <strong>Free delivery</strong> on orders over R$200
+            </div>
+          </div>
+          <div class="feat">
+            <span class="feat-icon">↩️</span>
+            <div class="feat-text">
+              <strong>30-day returns</strong> · No questions asked
+            </div>
+          </div>
+          <div class="feat">
+            <span class="feat-icon">🔒</span>
+            <div class="feat-text">
+              <strong>Secure checkout</strong> · 256-bit SSL encryption
+            </div>
+          </div>
+          <div class="feat">
+            <span class="feat-icon">✅</span>
+            <div class="feat-text">
+              <strong>2-year warranty</strong> · Manufacturer guarantee
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tabs-section">
+      <div class="tab-nav">
+        <button class="tab-btn active" onclick="switchTab('desc', this)">
+          Description
+        </button>
+        <button class="tab-btn" onclick="switchTab('reviews', this)">
+          Reviews (284)
+        </button>
+        <button class="tab-btn" onclick="switchTab('shipping', this)">
+          Shipping
+        </button>
+      </div>
+      <div class="tab-content active" id="tab-desc">
+        <h3 style="font-size: 20px; font-weight: 800; margin-bottom: 16px">
+          Product Details
+        </h3>
+        <p style="color: #666; line-height: 1.8; max-width: 600px">
+          The Air Arch Pro X1 represents the pinnacle of our sneaker
+          engineering. Crafted from premium full-grain leather with our
+          signature reinforced toe cap. The AirCush™ midsole delivers 40% more
+          impact absorption than standard foam soles. Available in limited
+          edition colorways — once they're gone, they're gone.
+        </p>
+        <ul
+          style="
+            margin-top: 20px;
+            padding-left: 20px;
+            color: #666;
+            line-height: 2;
+          "
+        >
+          <li>Premium full-grain leather upper</li>
+          <li>AirCush™ midsole technology</li>
+          <li>Rubber outsole with multi-directional grip</li>
+          <li>Breathable mesh lining</li>
+          <li>Removable memory foam insole</li>
+          <li>Handcrafted in Portugal</li>
+        </ul>
+      </div>
+      <div class="tab-content" id="tab-reviews">
+        <div class="review-card">
+          <div class="review-header">
+            <div class="review-author">Carlos M.</div>
+            <div class="review-date">March 2025</div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <div class="review-text">
+            Absolutely love these. The most comfortable sneakers I've ever
+            owned. Worth every centavo.
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-header">
+            <div class="review-author">Ana B.</div>
+            <div class="review-date">February 2025</div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <div class="review-text">
+            Ordered twice already. The quality is unmatched at this price point.
+            Highly recommend!
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-header">
+            <div class="review-author">Pedro S.</div>
+            <div class="review-date">January 2025</div>
+          </div>
+          <div class="review-stars">★★★★☆</div>
+          <div class="review-text">
+            Great product, runs slightly large. Order half a size down. Still an
+            excellent purchase.
+          </div>
+        </div>
+      </div>
+      <div class="tab-content" id="tab-shipping">
+        <h3 style="font-size: 20px; font-weight: 800; margin-bottom: 16px">
+          Shipping Information
+        </h3>
+        <p style="color: #666; line-height: 1.8">
+          Standard delivery: 3-5 business days · R$15<br />Express delivery: 1-2
+          business days · R$35<br />Free shipping on all orders over R$200<br /><br />Orders
+          placed before 2pm are shipped same day. You'll receive a tracking
+          number via email once your order is dispatched.
+        </p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
